@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/admindashboard.tsx","./src/components/badge.tsx","./src/components/clerkreviewpanel.tsx","./src/components/duplicatemonitor.tsx","./src/components/petitionmanagement.tsx"],"version":"5.7.3"}
